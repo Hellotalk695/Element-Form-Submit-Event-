@@ -1,1 +1,9 @@
-# Element-Form-Submit-Event-
+<script>jQuery( document ).ready(function( $ ){
+jQuery( document ).on('submit_success', function(){
+
+window.dataLayer = window.dataLayer || [];
+window.dataLayer.push({
+'event': 'elementorFormSubmitted'
+});
+});
+});</script>
